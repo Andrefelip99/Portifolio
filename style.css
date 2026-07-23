@@ -1,0 +1,531 @@
+/* RESET */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+body {
+
+    font-family: "Courier New", monospace;
+
+    background:#000;
+
+    color:#d1fae5;
+
+    line-height:1.6;
+
+    overflow-x:hidden;
+
+    position:relative;
+
+}
+
+
+
+/* FUNDO HACKER */
+
+.background-code {
+
+    position:fixed;
+
+    top:0;
+
+    left:0;
+
+    width:100%;
+
+    height:100%;
+
+    overflow:hidden;
+
+    z-index:0;
+
+    pointer-events:none;
+
+}
+
+
+
+.background-code span {
+
+    position:absolute;
+
+    color:rgba(0,255,120,0.75);
+
+    font-family:"Courier New", monospace;
+
+    white-space:nowrap;
+
+
+    text-shadow:
+
+    0 0 5px #00ff88,
+    0 0 15px #00ff88,
+    0 0 30px #00ff88;
+
+
+    animation-name:codeMove;
+
+    animation-timing-function:linear;
+
+    animation-iteration-count:infinite;
+
+}
+
+
+
+
+@keyframes codeMove {
+
+
+    from {
+
+        transform:translateY(100vh);
+
+    }
+
+
+    to {
+
+        transform:translateY(-120vh);
+
+    }
+
+}
+
+
+
+/* CONTEÚDO */
+
+.site-content {
+
+    position:relative;
+
+    z-index:2;
+
+}
+
+
+
+/* EFEITO SCANLINE */
+
+body::after {
+
+    content:"";
+
+    position:fixed;
+
+    top:0;
+
+    left:0;
+
+    width:100%;
+
+    height:100%;
+
+
+    background:
+
+    repeating-linear-gradient(
+        0deg,
+        rgba(0,255,120,0.03),
+        rgba(0,255,120,0.03) 1px,
+        transparent 1px,
+        transparent 3px
+    );
+
+
+    pointer-events:none;
+
+    z-index:1;
+
+}
+
+
+
+
+
+/* HEADER */
+
+
+header {
+
+    text-align:center;
+
+    padding:80px 20px;
+
+
+    background:
+
+    linear-gradient(
+        rgba(0,0,0,.65),
+        rgba(0,0,0,.65)
+    );
+
+
+    border-bottom:1px solid #00ff88;
+
+}
+
+
+
+header h1 {
+
+    font-size:50px;
+
+    color:#00ff88;
+
+
+    text-shadow:
+
+    0 0 10px #00ff88,
+    0 0 30px #00ff88;
+
+}
+
+
+
+header p {
+
+    margin-top:10px;
+
+    color:#94a3b8;
+
+    font-size:20px;
+
+}
+
+
+
+
+
+/* SEÇÕES */
+
+section {
+
+    max-width:1000px;
+
+    margin:50px auto;
+
+    padding:30px;
+
+
+    background:#050505;
+
+
+    border:
+
+    1px solid rgba(0,255,120,.25);
+
+
+    border-radius:15px;
+
+
+    box-shadow:
+
+    0 0 25px rgba(0,255,120,.08);
+
+
+}
+
+
+section h2 {
+
+    color:#00ff88;
+
+    font-size:32px;
+
+    margin-bottom:20px;
+
+
+    text-shadow:
+
+    0 0 10px #00ff88;
+
+}
+
+
+
+
+
+/* PROJETO */
+
+/* PROJETO */
+
+
+#projetos {
+
+    display:flex;
+
+    flex-wrap:wrap;
+
+    gap:25px;
+
+    justify-content:center;
+
+}
+
+
+.projeto {
+
+    background:#080808;
+
+    width:700px;
+
+    display:flex;
+
+    gap:25px;
+
+    padding:20px;
+
+    border-radius:15px;
+
+    border:1px solid rgba(0,255,120,.4);
+
+    transition:.4s;
+
+}
+
+
+
+.projeto:hover {
+
+
+    transform:translateY(-10px);
+
+
+    box-shadow:
+
+    0 0 35px rgba(0,255,120,.5);
+
+}
+
+
+
+
+.projeto img {
+
+
+    width:100%;
+
+    height:180px;
+
+    object-fit:cover;
+
+
+    border-radius:10px;
+
+
+    border:1px solid #00ff88;
+
+}
+
+
+
+
+.projeto h3 {
+
+    color:#fff;
+
+    font-size:20px;
+
+    margin-top:15px;
+
+}
+
+
+
+.projeto li {
+
+    margin:5px;
+
+}
+
+
+/* BOTÃO */
+
+
+.projeto a {
+
+
+    display:inline-block;
+
+
+    margin-top:200px;
+
+
+    padding:1px 10px;
+
+
+    background:#00ff88;
+
+
+    color:#000;
+
+
+    font-weight:bold;
+
+
+    text-decoration:none;
+
+
+    border-radius:5px;
+
+
+    box-shadow:
+
+    0 0 20px #00ff88;
+
+
+    transition:.3s;
+
+}
+
+
+
+
+.projeto a:hover {
+
+
+    transform:scale(1.1);
+
+
+}
+
+
+
+
+
+/* TECNOLOGIAS */
+
+
+#tecnologias ul {
+
+
+    display:flex;
+
+    flex-wrap:wrap;
+
+    gap:15px;
+
+    list-style:none;
+
+}
+
+
+
+
+#tecnologias li {
+
+
+    background:#050505;
+
+
+    border:1px solid #00ff88;
+
+
+    padding:10px 20px;
+
+
+    border-radius:20px;
+
+
+    box-shadow:
+
+    0 0 10px rgba(0,255,120,.3);
+
+}
+
+
+
+
+
+/* CONTATO */
+
+
+#contato a {
+
+
+    color:#00ff88;
+
+    margin-right:20px;
+
+    text-decoration:none;
+
+}
+
+
+
+
+#contato a:hover {
+
+
+    text-shadow:
+
+    0 0 10px #00ff88;
+
+}
+
+
+
+
+
+/* FOOTER */
+
+
+footer {
+
+
+    text-align:center;
+
+
+    padding:30px;
+
+
+    background:#000;
+
+
+    border-top:
+
+    1px solid #00ff88;
+
+
+    color:#64748b;
+
+}
+
+
+
+
+
+/* RESPONSIVO */
+
+
+
+
+@media(max-width:768px){
+
+
+header h1 {
+
+    font-size:35px;
+
+}
+
+
+section {
+
+    margin:25px 15px;
+
+}
+.projeto {
+
+    width:100%;
+
+}
+
+
+}
